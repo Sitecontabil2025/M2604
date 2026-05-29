@@ -1,0 +1,46 @@
+// URLs
+$urlImg: '../images/';
+
+// FONT-FAMILY
+$fontFamily: "Montserrat", sans-serif;
+$bodyFont: "Inter", "Roboto", sans-serif;
+$poppins: "Poppins", sans-serif;
+
+// COLORS
+$primary:     #007381; // Teal Contábil
+$secondary:   #8a8c4f; // Dourado/Oliva Contábil
+$dark:        #0b0f19; // Deep dark slate para seções
+$light:       #f8fafc; // Fundo ultra-light
+$gray-muted:  #64748b; // Cinza elegante
+
+// Premium UI variables
+$glass-bg-light: rgba(255, 255, 255, 0.75);
+$glass-bg-dark: rgba(11, 15, 25, 0.8);
+$glass-border-light: rgba(255, 255, 255, 0.4);
+$glass-border-dark: rgba(255, 255, 255, 0.08);
+$glass-blur: blur(12px);
+
+// SPACERS ARRAY --------------------
+$spacer: 1rem;
+$spacers: (
+    0: 0,
+    1: $spacer * .25,
+    2: $spacer * .5,
+    3: $spacer,
+    4: $spacer * 1.5,
+    5: $spacer * 3,
+    6: $spacer * 4,
+    7: $spacer * 5,
+    8: $spacer * 6.25,
+    9: $spacer * 7.5,
+    10: $spacer * 9.375,
+);
+
+:root{
+    --bs-white: #FFFFFF;
+    --bs-black: #000000;
+    --bs-dark: #0b0f19;
+    --bs-light: #f8fafc;
+}
+$min-contrast-ratio: 2 !default;
+

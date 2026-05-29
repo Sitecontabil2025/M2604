@@ -1,0 +1,110 @@
+// Component: Privacy Cookie Banner (Floating)
+
+.privacy-banner {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: 1040;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 16px;
+    padding: 16px 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    transform: translateY(150%);
+    opacity: 0;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+    display: none;
+    
+    @media (min-width: 576px) {
+        bottom: 24px;
+        left: 24px;
+        right: auto;
+        padding: 20px 24px;
+    }
+    
+    &.show-banner {
+        display: block;
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+    .banner-text {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        color: #475569;
+        margin-bottom: 16px;
+        
+        a {
+            color: $primary !important;
+            font-weight: 600;
+            text-decoration: underline !important;
+            
+            &:hover {
+                color: darken($primary, 10%) !important;
+            }
+        }
+        
+        [data-bs-theme="dark"] & {
+            color: #cbd5e1;
+            
+            a {
+                color: #00f2fe !important;
+            }
+        }
+    }
+    
+    .banner-buttons {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        
+        @media (max-width: 380px) {
+            flex-direction: column;
+            button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    }
+    
+    .btn-accept {
+        background-color: $primary;
+        color: var(--bs-white) !important;
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 8px 18px;
+        border-radius: 50px;
+        box-shadow: 0 4px 10px rgba(0, 115, 129, 0.15);
+        
+        &:hover {
+            background-color: darken($primary, 5%);
+            transform: translateY(-1px);
+        }
+    }
+    
+    .btn-decline {
+        border: 1px solid rgba(0, 115, 129, 0.2);
+        color: #64748b !important;
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 8px 18px;
+        border-radius: 50px;
+        
+        &:hover {
+            background-color: rgba(0, 115, 129, 0.05);
+            color: $primary !important;
+        }
+        
+        [data-bs-theme="dark"] & {
+            border-color: rgba(255, 255, 255, 0.1);
+            color: #94a3b8 !important;
+            
+            &:hover {
+                background-color: rgba(255, 255, 255, 0.05);
+                color: var(--bs-white) !important;
+            }
+        }
+    }
+}
