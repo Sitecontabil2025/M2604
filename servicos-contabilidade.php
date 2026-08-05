@@ -54,14 +54,14 @@ if(!$servico_atual) {
                     <div class="d-flex align-items-start gap-3">
                         <i class="fa-solid fa-square-check text-primary fs-5 mt-1"></i>
                         <div>
-                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Escrituração Fiscal & Digital</h5>
+                            <h5 class="fw-bold mb-1 text-base-size">Escrituração Fiscal & Digital</h5>
                             <span class="text-muted small">Cálculo de guias de impostos federais, estaduais e municipais com relatórios analíticos de faturamento.</span>
                         </div>
                     </div>
                     <div class="d-flex align-items-start gap-3">
                         <i class="fa-solid fa-square-check text-primary fs-5 mt-1"></i>
                         <div>
-                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Balanços & DRE</h5>
+                            <h5 class="fw-bold mb-1 text-base-size">Balanços & DRE</h5>
                             <span class="text-muted small">Elaboração anual de Balanço e DRE detalhados para comprovação financeira bancária e análise gerencial de lucros.</span>
                         </div>
                     </div>
@@ -71,7 +71,7 @@ if(!$servico_atual) {
             <!-- Graphic Illustration Card -->
             <div class="col-lg-5" data-aos="fade-left">
                 <div class="glass-panel p-4 p-md-5 rounded-5 border border-light text-center position-relative">
-                    <div class="ambient-glow glow-2" style="opacity: 0.1; top: -10%; right: -10%;"></div>
+                    <div class="ambient-glow glow-2 glow-tr-sm"></div>
                     <i class="fa-solid fa-file-signature text-gradient display-4 mb-4"></i>
                     <h4 class="fw-bold mb-3">Segurança e Tranquilidade</h4>
                     <p class="text-muted small mb-4">

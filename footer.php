@@ -19,7 +19,7 @@ require_once("contents/utilitarios.php");
         <div class="row gy-5 justify-content-between">
             <!-- Brand & Description -->
             <div class="col-lg-4 text-center text-lg-start">
-                <span class="fs-4 fw-bolder text-gradient mb-4 d-inline-block" style="font-family: 'Montserrat', sans-serif;">
+                <span class="fs-4 fw-bolder text-gradient mb-4 d-inline-block font-montserrat">
                     <i class="fa-solid fa-calculator me-2"></i><?= $escritorio; ?>
                 </span>
                 <p class="small mb-4 text-white pe-lg-4">

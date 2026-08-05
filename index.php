@@ -10,7 +10,7 @@ require_once("contents/faq.php");
 ?>
 
 <!-- MAIN HERO SECTION -->
-<section class="hero-section position-relative">
+<section class="hero-section position-relative" id="hero">
     <div class="ambient-glow glow-1"></div>
     <div class="ambient-glow glow-2"></div>
     
@@ -46,7 +46,7 @@ require_once("contents/faq.php");
                     <div class="hero-dashboard-card glass-panel">
                         <div class="d-flex align-items-center justify-content-between mb-4 border-bottom border-light pb-3">
                             <div class="d-flex align-items-center gap-2">
-                                <span class="d-inline-block bg-success rounded-circle" style="width: 10px; height: 10px;"></span>
+                                <span class="d-inline-block bg-success rounded-circle status-dot"></span>
                                 <h6 class="m-0 fw-bold">Visão Geral Contábil</h6>
                             </div>
                             <span class="badge bg-light text-dark rounded-pill py-1 px-2 small fw-bold">Live</span>
@@ -68,7 +68,7 @@ require_once("contents/faq.php");
                                     <i class="fa-solid fa-receipt text-primary fs-5"></i>
                                     <div>
                                         <p class="m-0 small fw-bold">Planejamento Tributário</p>
-                                        <span class="text-muted" style="font-size: 0.75rem;">Simulação Simples Nacional</span>
+                                        <span class="text-muted text-xs">Simulação Simples Nacional</span>
                                     </div>
                                 </div>
                                 <span class="badge bg-success bg-opacity-10 text-success rounded-pill px-2 py-1 small">Ativo</span>
@@ -79,7 +79,7 @@ require_once("contents/faq.php");
                                     <i class="fa-solid fa-users-gear text-primary fs-5"></i>
                                     <div>
                                         <p class="m-0 small fw-bold">Folha de Pagamento</p>
-                                        <span class="text-muted" style="font-size: 0.75rem;">Folha de Sócios & Colaboradores</span>
+                                        <span class="text-muted text-xs">Folha de Sócios & Colaboradores</span>
                                     </div>
                                 </div>
                                 <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-2 py-1 small">Em dia</span>
@@ -93,7 +93,7 @@ require_once("contents/faq.php");
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
                         <div>
-                            <span class="text-muted d-block small" style="font-size: 0.75rem;">Economia Tributária</span>
+                            <span class="text-muted d-block small text-xs">Economia Tributária</span>
                             <span class="fw-extrabold text-success fs-6">R$ 18.400 / ano</span>
                         </div>
                     </div>
@@ -104,7 +104,7 @@ require_once("contents/faq.php");
                             <i class="fa-solid fa-clock-rotate-left"></i>
                         </div>
                         <div>
-                            <span class="text-muted d-block small" style="font-size: 0.75rem;">Obrigações Fiscais</span>
+                            <span class="text-muted d-block small text-xs">Obrigações Fiscais</span>
                             <span class="fw-bold text-dark fs-6">100% Entregues</span>
                         </div>
                     </div>
@@ -351,8 +351,8 @@ require_once("contents/faq.php");
 <section class="section-padding">
     <div class="container">
         <div class="glass-panel p-5 rounded-5 border border-light position-relative overflow-hidden text-center" data-aos="zoom-in">
-            <div class="ambient-glow glow-1" style="opacity: 0.1; top: -50%; left: -20%;"></div>
-            <div class="ambient-glow glow-2" style="opacity: 0.1; bottom: -50%; right: -20%;"></div>
+            <div class="ambient-glow glow-1 glow-tl-lg"></div>
+            <div class="ambient-glow glow-2 glow-br-lg"></div>
             
             <div class="position-relative z-3 py-3">
                 <span class="badge-premium mx-auto">
@@ -362,7 +362,7 @@ require_once("contents/faq.php");
                     Pronto para acelerar os resultados <br>
                     da sua empresa?
                 </h2>
-                <p class="mx-auto text-muted mb-5 text-center" style="max-width: 600px;">
+                <p class="mx-auto text-muted mb-5 text-center max-w-600">
                     Fale com um consultor agora mesmo e tire todas as suas dúvidas sobre impostos, regime societário e segurança fiscal para a sua empresa.
                 </p>
                 <div class="d-flex flex-wrap justify-content-center gap-3">

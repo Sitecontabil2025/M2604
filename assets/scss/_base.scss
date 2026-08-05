@@ -4,6 +4,11 @@ body {
     background-color: var(--bs-light);
     color: #1e293b;
     overflow-x: hidden;
+    
+    [data-bs-theme="dark"] & {
+        background-color: $dark;
+        color: #e2e8f0;
+    }
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -11,6 +16,10 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     letter-spacing: -0.02em;
     color: $dark;
+    
+    [data-bs-theme="dark"] & {
+        color: var(--bs-white);
+    }
 }
 
 a {
@@ -47,19 +56,24 @@ button {
     -webkit-backdrop-filter: $glass-blur;
     border: 1px solid $glass-border-light;
     box-shadow: 0 8px 32px 0 rgba(0, 115, 129, 0.05);
-}
-
-[data-bs-theme="dark"] {
-    body {
-        background-color: $dark;
-        color: #e2e8f0;
-    }
-    h1, h2, h3, h4, h5, h6 {
-        color: var(--bs-white);
-    }
-    .glass-panel {
+    
+    [data-bs-theme="dark"] & {
         background: $glass-bg-dark;
         border: 1px solid $glass-border-dark;
         box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
     }
+}
+
+// Custom Utilities for replacing inline CSS
+.text-xs { font-size: 0.75rem !important; }
+.text-base-size { font-size: 1rem !important; }
+.status-dot { width: 10px; height: 10px; }
+.max-w-600 { max-width: 600px; }
+.font-montserrat { font-family: 'Montserrat', sans-serif; }
+.min-h-250 { min-height: 250px; }
+.logo-h-40 { max-height: 40px; width: auto; }
+.card-icon-wrapper-sm { 
+    width: 48px !important; 
+    height: 48px !important; 
+    font-size: 1.25rem !important; 
 }

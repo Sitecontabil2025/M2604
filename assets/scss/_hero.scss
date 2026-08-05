@@ -1,8 +1,8 @@
 // Component: Hero Section (Fusion SaaS Style)
 
 .hero-section {
-    padding-top: 180px;
-    padding-bottom: 120px;
+    padding-top: calc(var(--headerHeight) + 50px);
+    padding-bottom: var(--headerHeight);
     position: relative;
     overflow: hidden;
     background-color: var(--bs-light);
@@ -33,6 +33,30 @@
         background: radial-gradient(circle, $secondary 0%, rgba(0, 0, 0, 0) 70%);
         bottom: 10%;
         right: -10%;
+    }
+
+    &.glow-tr {
+        top: -20%;
+        right: -20%;
+        opacity: 0.1;
+    }
+    
+    &.glow-tr-sm {
+        top: -10%;
+        right: -10%;
+        opacity: 0.1;
+    }
+
+    &.glow-tl-lg {
+        top: -50%;
+        left: -20%;
+        opacity: 0.1;
+    }
+
+    &.glow-br-lg {
+        bottom: -50%;
+        right: -20%;
+        opacity: 0.1;
     }
 
     [data-bs-theme="dark"] & {

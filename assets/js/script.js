@@ -1,19 +1,32 @@
 // Script: Premium UI Controls & Animations
+const myItem = (el) => document.querySelector(el);
+
+const Header = myItem('#mainNav')
+const Hero = myItem('#hero');
+
+function adjustBanner() {
+    if (!Header || !Hero) return
+    const headerHeight = Header.offsetHeight;
+    Hero.style.setProperty("--headerHeight", `${headerHeight}px`);
+}
+
+window.addEventListener("load", adjustBanner);
+window.addEventListener("resize", adjustBanner);
 
 $(document).ready(function () {
     // 1. PHONE/CELULAR MASK
     var SPMaskBehavior = function (val) {
         return val.replace(/\D/g, '').length === 11 ? '(00) 00000-0000' : '(00) 0000-00009';
     },
-    spOptions = {
-        onKeyPress: function (val, e, field, options) {
-            field.mask(SPMaskBehavior.apply({}, arguments), options);
-        }
-    };
+        spOptions = {
+            onKeyPress: function (val, e, field, options) {
+                field.mask(SPMaskBehavior.apply({}, arguments), options);
+            }
+        };
     $('.celular-mask').mask(SPMaskBehavior, spOptions);
 
     // 2. FIXED NAVBAR GLASSMORPHISM ON SCROLL
-    $(window).scroll(function() {
+    $(window).scroll(function () {
         if ($(this).scrollTop() > 40) {
             $('header').addClass('fixed-header');
         } else {
@@ -28,8 +41,8 @@ $(document).ready(function () {
     // 3. LIGHT / DARK THEME TOGGLER
     const storedTheme = localStorage.getItem('sitecontabil-theme') || 'dark';
     $('html').attr('data-bs-theme', storedTheme);
-    
-    $('#theme-toggle').on('click', function() {
+
+    $('#theme-toggle').on('click', function () {
         const currentTheme = $('html').attr('data-bs-theme');
         const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
         $('html').attr('data-bs-theme', newTheme);
@@ -44,13 +57,13 @@ $(document).ready(function () {
             date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
             expires = "; expires=" + date.toUTCString();
         }
-        document.cookie = name + "=" + (value || "")  + expires + "; path=/";
+        document.cookie = name + "=" + (value || "") + expires + "; path=/";
     }
 
     function getCookie(name) {
         var nameEQ = name + "=";
         var ca = document.cookie.split(';');
-        for(var i=0; i < ca.length; i++) {
+        for (var i = 0; i < ca.length; i++) {
             var c = ca[i];
             while (c.charAt(0) == ' ') c = c.substring(1, c.length);
             if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
@@ -60,17 +73,17 @@ $(document).ready(function () {
 
     // Show cookie consent if not already accepted
     if (!getCookie('cookie_aceito')) {
-        setTimeout(function() {
+        setTimeout(function () {
             $('#privacy-cookie-banner').addClass('show-banner');
         }, 1500); // Elegant delayed popup
     }
 
-    $('#btn-accept-cookies').on('click', function() {
+    $('#btn-accept-cookies').on('click', function () {
         setCookie('cookie_aceito', '1', 30); // Save for 30 days
         $('#privacy-cookie-banner').removeClass('show-banner');
     });
 
-    $('#btn-decline-cookies').on('click', function() {
+    $('#btn-decline-cookies').on('click', function () {
         // Just hide for this session
         $('#privacy-cookie-banner').removeClass('show-banner');
     });
@@ -134,7 +147,7 @@ $(document).ready(function () {
                     closeIcon: true,
                     icon: "fas fa-times",
                     buttons: {
-                        ok: function () {}
+                        ok: function () { }
                     }
                 });
             },

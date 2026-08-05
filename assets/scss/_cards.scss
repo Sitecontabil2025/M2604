@@ -45,6 +45,57 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
         }
     }
+    &-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: $dark;
+        
+        [data-bs-theme="dark"] & {
+            color: var(--bs-white);
+        }
+    }
+
+    &-text {
+        color: #64748b;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+        flex-grow: 1;
+
+        [data-bs-theme="dark"] & {
+            color: #94a3b8;
+        }
+    }
+
+    &-link {
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: $primary !important;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        
+        i {
+            transition: transform 0.2s ease;
+        }
+        
+        &:hover {
+            color: darken($primary, 10%) !important;
+            
+            i {
+                transform: translateX(4px);
+            }
+        }
+
+        [data-bs-theme="dark"] & {
+            color: #00f2fe !important;
+            
+            &:hover {
+                color: lighten(#00f2fe, 10%) !important;
+            }
+        }
+    }
 }
 
 .card-icon-wrapper {
@@ -73,58 +124,6 @@
     &.bg-tertiary-gradient {
         background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
         box-shadow: 0 8px 16px rgba(2, 132, 199, 0.15);
-    }
-}
-
-.card-premium-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    margin-bottom: 12px;
-    color: $dark;
-    
-    [data-bs-theme="dark"] & {
-        color: var(--bs-white);
-    }
-}
-
-.card-premium-text {
-    color: #64748b;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    margin-bottom: 20px;
-    flex-grow: 1;
-
-    [data-bs-theme="dark"] & {
-        color: #94a3b8;
-    }
-}
-
-.card-premium-link {
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: $primary !important;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    
-    i {
-        transition: transform 0.2s ease;
-    }
-    
-    &:hover {
-        color: darken($primary, 10%) !important;
-        
-        i {
-            transform: translateX(4px);
-        }
-    }
-
-    [data-bs-theme="dark"] & {
-        color: #00f2fe !important;
-        
-        &:hover {
-            color: lighten(#00f2fe, 10%) !important;
-        }
     }
 }
 

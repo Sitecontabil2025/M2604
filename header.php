@@ -60,13 +60,13 @@ $json_ler = (isset($url_json_ler)) ? get_materias($url_json_ler) : NULL;
     </div>
 
     <!-- HEADER / NAVIGATION (FUSION SAAS STYLE) -->
-    <header class="py-3">
+    <header class="py-3" id="mainNav">
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light glass-panel navbar-container">
                 <div class="container-fluid p-0">
                     <!-- Brand Logo -->
                     <a class="navbar-brand d-flex align-items-center m-0" href="<?= base_url() ?>" target="_self">
-                        <img src="<?= base_url('assets/images/logo.png') ?>" alt="<?= $escritorio; ?>" class="navbar-logo" style="max-height: 40px; width: auto;">
+                        <img src="<?= base_url('assets/images/logo.png') ?>" alt="<?= $escritorio; ?>" class="navbar-logo logo-h-40">
                     </a>
                     
                     <!-- Mobile Toggler -->

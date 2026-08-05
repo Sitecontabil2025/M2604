@@ -28,130 +28,129 @@ footer {
             background-color: $primary;
         }
     }
-}
-
-.nav-footer {
-    list-style: none;
-    padding-left: 0;
-    margin-bottom: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-    gap: 12px 24px;
-    
-    li {
-        a {
-            color: #94a3b8 !important;
-            font-size: 0.9rem;
-            display: inline-flex;
-            align-items: center;
-            
-            &::before {
-                content: '\f105';
-                font-family: 'Font Awesome 6 Free', 'Font Awesome 5 Free';
-                font-weight: 900;
-                margin-right: 8px;
-                font-size: 0.8rem;
-                opacity: 0.5;
-                transition: transform 0.2s ease;
-            }
-            
-            &:hover {
-                color: #00f2fe !important;
-                transform: translateX(4px);
+    .nav-footer {
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 12px 24px;
+        
+        li {
+            a {
+                color: #94a3b8 !important;
+                font-size: 0.9rem;
+                display: inline-flex;
+                align-items: center;
                 
                 &::before {
-                    opacity: 1;
-                    color: #00f2fe;
+                    content: '\f105';
+                    font-family: 'Font Awesome 6 Free', 'Font Awesome 5 Free';
+                    font-weight: 900;
+                    margin-right: 8px;
+                    font-size: 0.8rem;
+                    opacity: 0.5;
+                    transition: transform 0.2s ease;
+                }
+                
+                &:hover {
+                    color: #00f2fe !important;
+                    transform: translateX(4px);
+                    
+                    &::before {
+                        opacity: 1;
+                        color: #00f2fe;
+                    }
                 }
             }
         }
     }
-}
 
-.footer-contact-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 16px;
-    
-    i {
-        font-size: 1.1rem;
-        color: $primary;
-        margin-top: 3px;
-        flex-shrink: 0;
-        
-        [data-bs-theme="dark"] & {
-            color: #00f2fe;
-        }
-    }
-    
-    a, span {
-        font-size: 0.92rem;
-        color: #94a3b8;
-        line-height: 1.5;
-    }
-    
-    a:hover {
-        color: #00f2fe !important;
-    }
-}
-
-.icon-socialMedia {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 42px;
-    height: 42px;
-    border-radius: 10px;
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: #94a3b8 !important;
-    margin-right: 12px;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    
-    i {
-        font-size: 1.2rem;
-        transition: transform 0.3s ease;
-    }
-    
-    &:hover {
-        background-color: $primary;
-        border-color: $primary;
-        color: var(--bs-white) !important;
-        transform: translateY(-4px);
-        box-shadow: 0 8px 20px rgba(0, 115, 129, 0.3);
+    .footer-contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 16px;
         
         i {
-            transform: scale(1.1);
-        }
-    }
-}
-
-.footer-bottom {
-    margin-top: 60px;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    padding-top: 24px;
-    padding-bottom: 24px;
-    
-    p {
-        font-size: 0.85rem;
-        color: #64748b;
-        
-        a {
-            color: #94a3b8 !important;
-            font-weight: 600;
+            font-size: 1.1rem;
+            color: $primary;
+            margin-top: 3px;
+            flex-shrink: 0;
             
-            &:hover {
-                color: var(--bs-white) !important;
+            [data-bs-theme="dark"] & {
+                color: #00f2fe;
             }
         }
         
-        img {
-            margin-right: 4px;
-            filter: brightness(0.8);
+        a, span {
+            font-size: 0.92rem;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+        
+        a:hover {
+            color: #00f2fe !important;
+        }
+    }
+
+    .icon-socialMedia {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: #94a3b8 !important;
+        margin-right: 12px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        
+        i {
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+        
+        &:hover {
+            background-color: $primary;
+            border-color: $primary;
+            color: var(--bs-white) !important;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 115, 129, 0.3);
             
-            &:hover {
-                filter: brightness(1);
+            i {
+                transform: scale(1.1);
+            }
+        }
+    }
+
+    .footer-bottom {
+        margin-top: 60px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        padding-top: 24px;
+        padding-bottom: 24px;
+        
+        p {
+            font-size: 0.85rem;
+            color: #64748b;
+            
+            a {
+                color: #94a3b8 !important;
+                font-weight: 600;
+                
+                &:hover {
+                    color: var(--bs-white) !important;
+                }
+            }
+            
+            img {
+                margin-right: 4px;
+                filter: brightness(0.8);
+                
+                &:hover {
+                    filter: brightness(1);
+                }
             }
         }
     }

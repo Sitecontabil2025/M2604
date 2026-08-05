@@ -54,14 +54,14 @@ if(!$servico_atual) {
                     <div class="d-flex align-items-start gap-3">
                         <i class="fa-solid fa-square-check text-primary fs-5 mt-1"></i>
                         <div>
-                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Estudo Societário Completo</h5>
+                            <h5 class="fw-bold mb-1 text-base-size">Estudo Societário Completo</h5>
                             <span class="text-muted small">Análise de enquadramento de sócios, participações e capital social ideal.</span>
                         </div>
                     </div>
                     <div class="d-flex align-items-start gap-3">
                         <i class="fa-solid fa-square-check text-primary fs-5 mt-1"></i>
                         <div>
-                            <h5 class="fw-bold mb-1" style="font-size: 1rem;">Diagnóstico e Elisão Fiscal</h5>
+                            <h5 class="fw-bold mb-1 text-base-size">Diagnóstico e Elisão Fiscal</h5>
                             <span class="text-muted small">Planejamento focado em enquadrar legalmente sua empresa no regime que pague o menor imposto.</span>
                         </div>
                     </div>
@@ -71,7 +71,7 @@ if(!$servico_atual) {
             <!-- Graphic Illustration Card -->
             <div class="col-lg-5" data-aos="fade-left">
                 <div class="glass-panel p-4 p-md-5 rounded-5 border border-light text-center position-relative">
-                    <div class="ambient-glow glow-2" style="opacity: 0.1; top: -10%; right: -10%;"></div>
+                    <div class="ambient-glow glow-2 glow-tr-sm"></div>
                     <i class="fa-solid fa-chart-line text-gradient display-4 mb-4"></i>
                     <h4 class="fw-bold mb-3">Impulsione seus Resultados</h4>
                     <p class="text-muted small mb-4">

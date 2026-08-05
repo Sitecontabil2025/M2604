@@ -10,153 +10,142 @@ header {
     
     &.fixed-header {
         position: fixed;
-        top: 0 !important; // Mantém colado no topo ao rolar a página
-        // background: rgba(255, 255, 255, 0.85);
-        // backdrop-filter: $glass-blur;
-        // border-bottom: 1px solid rgba(0, 115, 129, 0.08);
-        // box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        top: 0 !important;
         animation: slideDown 0.4s ease-out forwards;
         padding-top: 5px !important;
         padding-bottom: 5px !important;
         
-        // [data-bs-theme="dark"] & {
-        //     background: rgba(11, 15, 25, 0.85);
-        //     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-        //     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        // }
-
         .navbar-container {
             @media (max-width: 991.98px) {
-                margin-top: 10px !important; // Fica compacto e flutuando ao rolar a página
+                margin-top: 10px !important;
             }
         }
     }
-}
 
-.navbar-container {
-    padding: 12px 24px;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-    
-    @media (max-width: 991.98px) {
-        margin-top: 45px !important; // Puxa o card para baixo no mobile de forma garantida (ignorando py-3 do Bootstrap)
-    }
-}
-
-.navbar-logo {
-    display: inline-block;
-    transition: all 0.3s ease;
-    
-    [data-bs-theme="dark"] & {
-        filter: brightness(0) invert(1);
-    }
-}
-
-.nav-link {
-    font-weight: 600;
-    color: #475569 !important;
-    padding: 8px 16px !important;
-    border-radius: 8px;
-    font-size: 0.95rem;
-    transition: all 0.2s ease !important;
-
-    &:hover, &.active {
-        color: $primary !important;
-        background-color: rgba(0, 115, 129, 0.06);
-    }
-
-    [data-bs-theme="dark"] & {
-        color: #94a3b8 !important;
+    .navbar-container {
+        padding: 12px 24px;
+        border-radius: 20px;
+        transition: all 0.3s ease;
         
+        @media (max-width: 991.98px) {
+            margin-top: 45px !important;
+        }
+    }
+
+    .navbar-logo {
+        display: inline-block;
+        transition: all 0.3s ease;
+        
+        [data-bs-theme="dark"] & {
+            filter: brightness(0) invert(1);
+        }
+    }
+
+    .nav-link {
+        font-weight: 600;
+        color: #475569 !important;
+        padding: 8px 16px !important;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        transition: all 0.2s ease !important;
+
         &:hover, &.active {
-            color: #00f2fe !important;
-            background-color: rgba(0, 242, 254, 0.08);
+            color: $primary !important;
+            background-color: rgba(0, 115, 129, 0.06);
+        }
+
+        [data-bs-theme="dark"] & {
+            color: #94a3b8 !important;
+            
+            &:hover, &.active {
+                color: #00f2fe !important;
+                background-color: rgba(0, 242, 254, 0.08);
+            }
         }
     }
-}
 
-.dropdown-menu {
-    border: 1px solid $glass-border-light;
-    background: rgba(255, 255, 255, 0.98);
-    backdrop-filter: $glass-blur;
-    border-radius: 12px;
-    box-shadow: 0 10px 40px rgba(0, 115, 129, 0.08);
-    padding: 10px;
-    margin-top: 8px !important;
-    animation: dropdownFade 0.3s ease forwards;
+    .dropdown-menu {
+        border: 1px solid $glass-border-light;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: $glass-blur;
+        border-radius: 12px;
+        box-shadow: 0 10px 40px rgba(0, 115, 129, 0.08);
+        padding: 10px;
+        margin-top: 8px !important;
+        animation: dropdownFade 0.3s ease forwards;
 
-    [data-bs-theme="dark"] & {
-        background: rgba(15, 23, 42, 0.98);
-        border: 1px solid $glass-border-dark;
-        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-    }
-}
-
-.dropdown-item {
-    font-weight: 500;
-    font-size: 0.9rem;
-    padding: 10px 16px;
-    border-radius: 6px;
-    color: #334155;
-    transition: all 0.2s ease;
-
-    &:hover {
-        background-color: rgba(0, 115, 129, 0.08);
-        color: $primary !important;
+        [data-bs-theme="dark"] & {
+            background: rgba(15, 23, 42, 0.98);
+            border: 1px solid $glass-border-dark;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
     }
 
-    [data-bs-theme="dark"] & {
-        color: #cbd5e1;
-        
+    .dropdown-item {
+        font-weight: 500;
+        font-size: 0.9rem;
+        padding: 10px 16px;
+        border-radius: 6px;
+        color: #334155;
+        transition: all 0.2s ease;
+
         &:hover {
-            background-color: rgba(0, 242, 254, 0.08);
-            color: #00f2fe !important;
+            background-color: rgba(0, 115, 129, 0.08);
+            color: $primary !important;
+        }
+
+        [data-bs-theme="dark"] & {
+            color: #cbd5e1;
+            
+            &:hover {
+                background-color: rgba(0, 242, 254, 0.08);
+                color: #00f2fe !important;
+            }
         }
     }
-}
 
-.btn-cta-nav {
-    background-color: $primary;
-    color: var(--bs-white) !important;
-    font-weight: 600;
-    padding: 10px 22px !important;
-    border-radius: 50px;
-    box-shadow: 0 4px 14px rgba(0, 115, 129, 0.3);
-    
-    &:hover {
-        background-color: darken($primary, 5%);
-        transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(0, 115, 129, 0.4);
-    }
-
-    [data-bs-theme="dark"] & {
+    .btn-cta-nav {
         background-color: $primary;
         color: var(--bs-white) !important;
+        font-weight: 600;
+        padding: 10px 22px !important;
+        border-radius: 50px;
+        box-shadow: 0 4px 14px rgba(0, 115, 129, 0.3);
         
         &:hover {
-            background-color: lighten($primary, 5%);
+            background-color: darken($primary, 5%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 115, 129, 0.4);
+        }
+
+        [data-bs-theme="dark"] & {
+            background-color: $primary;
+            color: var(--bs-white) !important;
+            
+            &:hover {
+                background-color: lighten($primary, 5%);
+            }
         }
     }
-}
 
-// Mobile Menu toggler
-.btn-open {
-    color: $primary;
-    border: 1px solid rgba(0, 115, 129, 0.2);
-    background-color: rgba(255, 255, 255, 0.8);
-    transition: all 0.2s ease;
-    
-    &:hover {
-        background-color: rgba(0, 115, 129, 0.08);
-    }
-
-    [data-bs-theme="dark"] & {
-        color: #00f2fe;
-        border: 1px solid rgba(0, 242, 254, 0.2);
-        background-color: rgba(15, 23, 42, 0.8);
+    .btn-open {
+        color: $primary;
+        border: 1px solid rgba(0, 115, 129, 0.2);
+        background-color: rgba(255, 255, 255, 0.8);
+        transition: all 0.2s ease;
         
         &:hover {
-            background-color: rgba(0, 242, 254, 0.1);
+            background-color: rgba(0, 115, 129, 0.08);
+        }
+
+        [data-bs-theme="dark"] & {
+            color: #00f2fe;
+            border: 1px solid rgba(0, 242, 254, 0.2);
+            background-color: rgba(15, 23, 42, 0.8);
+            
+            &:hover {
+                background-color: rgba(0, 242, 254, 0.1);
+            }
         }
     }
 }

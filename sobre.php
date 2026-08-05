@@ -59,7 +59,7 @@ require_once("contents/institucional.php");
             <!-- Graphic Illustration Card -->
             <div class="col-lg-5" data-aos="fade-left">
                 <div class="glass-panel p-4 rounded-5 border border-light position-relative">
-                    <div class="ambient-glow glow-2" style="opacity: 0.1; top:-20%; right:-20%;"></div>
+                    <div class="ambient-glow glow-2 glow-tr"></div>
                     <h5 class="fw-bold mb-3"><i class="fa-solid fa-award text-warning me-2"></i> Por que nos escolher?</h5>
                     <p class="small text-muted mb-4">
                         Garantimos que todas as suas obrigações acessórias federais, estaduais e municipais sejam analisadas e validadas por especialistas antes do envio, evitando surpresas com o Fisco.
