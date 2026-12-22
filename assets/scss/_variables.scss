@@ -7,17 +7,39 @@ $bodyFont: "Inter", "Roboto", sans-serif;
 $poppins: "Poppins", sans-serif;
 
 // COLORS
-$primary:     #007381; // Teal Contábil
-$secondary:   #8a8c4f; // Dourado/Oliva Contábil
-$dark:        #0b0f19; // Deep dark slate para seções
-$light:       #f8fafc; // Fundo ultra-light
-$gray-muted:  #64748b; // Cinza elegante
+$primary:       #007381; // Teal Contábil
+$secondary:     #8a8c4f; // Dourado/Oliva Contábil
+$dark:          #0b0f19; // Deep dark slate para seções
+$light:         #f8fafc; // Fundo ultra-light
+$gray-muted:    #64748b; // Cinza elegante
+
+$white:         #FFFFFF;
+$black:         #000000;
+$slate-950:     #0f172a;
+$slate-800:     #1e293b;
+$slate-700:     #334155;
+$slate-600:     #475569;
+$slate-500:     #64748b;
+$slate-400:     #94a3b8;
+$slate-300:     #cbd5e1;
+$slate-200:     #e2e8f0;
+$slate-100:     #f1f5f9;
+$cyan:          #00f2fe;
+$cyan-alpha-20: #00f2fe33;
+$sky-600:       #0284c7;
+$sky-700:       #0369a1;
+$sky-400:       #0ea5e9;
+$emerald:       #10b981;
+$whatsapp:      #25d366;
+$amber:         #f59e0b;
+$primary-dark:  #004951;
+$transparent:   transparent;
 
 // Premium UI variables
-$glass-bg-light: rgba(255, 255, 255, 0.75);
-$glass-bg-dark: rgba(11, 15, 25, 0.8);
-$glass-border-light: rgba(255, 255, 255, 0.4);
-$glass-border-dark: rgba(255, 255, 255, 0.08);
+$glass-bg-light: rgba($white, 0.75);
+$glass-bg-dark: rgba($dark, 0.8);
+$glass-border-light: rgba($white, 0.4);
+$glass-border-dark: rgba($white, 0.08);
 $glass-blur: blur(12px);
 
 // SPACERS ARRAY --------------------
@@ -37,10 +59,10 @@ $spacers: (
 );
 
 :root{
-    --bs-white: #FFFFFF;
-    --bs-black: #000000;
-    --bs-dark: #0b0f19;
-    --bs-light: #f8fafc;
+    --bs-white: #{$white};
+    --bs-black: #{$black};
+    --bs-dark: #{$dark};
+    --bs-light: #{$light};
 }
 $min-contrast-ratio: 2 !default;
 

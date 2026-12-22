@@ -1,13 +1,13 @@
 body {
     scroll-behavior: smooth;
     font-family: $bodyFont;
-    background-color: var(--bs-light);
-    color: #1e293b;
+    background-color: $light;
+    color: $slate-800;
     overflow-x: hidden;
     
     [data-bs-theme="dark"] & {
         background-color: $dark;
-        color: #e2e8f0;
+        color: $slate-200;
     }
 }
 
@@ -18,7 +18,7 @@ h1, h2, h3, h4, h5, h6 {
     color: $dark;
     
     [data-bs-theme="dark"] & {
-        color: var(--bs-white);
+        color: $white;
     }
 }
 
@@ -39,14 +39,14 @@ input, button, textarea, select {
 }
 
 button {
-    background: transparent;
+    background: $transparent;
     border: none;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 ::selection {
     background-color: darken($primary, 10%);
-    color: var(--bs-white);
+    color: $white;
 }
 
 // Custom Glassmorphism class
@@ -55,12 +55,12 @@ button {
     backdrop-filter: $glass-blur;
     -webkit-backdrop-filter: $glass-blur;
     border: 1px solid $glass-border-light;
-    box-shadow: 0 8px 32px 0 rgba(0, 115, 129, 0.05);
+    box-shadow: 0 8px 32px 0 rgba($primary, 0.05);
     
     [data-bs-theme="dark"] & {
         background: $glass-bg-dark;
         border: 1px solid $glass-border-dark;
-        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        box-shadow: 0 8px 32px 0 rgba($black, 0.37);
     }
 }
 
